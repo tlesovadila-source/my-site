@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Пекарня «Корица»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Lora:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-w">
+            <a href="index.html" class="logo">Корица</a>
+            <nav aria-label="Основное меню">
+                <ul class="navlinks">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html" class="active" aria-current="page">Меню</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-page" aria-labelledby="menu-title">
+            <div class="container">
+                <h1 class="menu-title" id="menu-title">Меню</h1>
+
+                <nav class="menu-tabs" aria-label="Разделы меню">
+                    <a href="#bread" class="menu-tab">Хлеб</a>
+                    <a href="#pastry" class="menu-tab">Выпечка</a>
+                    <a href="#drinks" class="menu-tab">Напитки</a>
+                </nav>
+
+                <section class="menu-section" id="bread" aria-labelledby="bread-title">
+                    <h2 class="menu-section-title" id="bread-title">Хлеб</h2>
+                    <ul class="menu-grid">
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/10.png" alt="Хлеб на закваске">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">На закваске</h3>
+                                <p class="menu-card-text">Пшеничный, 700 г</p>
+                                <p class="menu-card-price">5,50 €</p>
+                            </div>
+                        </li>
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/9.png" alt="Ржаной хлеб">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">Ржаной</h3>
+                                <p class="menu-card-text">С тмином, 600 г</p>
+                                <p class="menu-card-price">4,90 €</p>
+                            </div>
+                        </li>
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/11.png" alt="Багет">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">Багет</h3>
+                                <p class="menu-card-text">Классический, 250 г</p>
+                                <p class="menu-card-price">2,40 €</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="menu-section" id="pastry" aria-labelledby="pastry-title">
+                    <h2 class="menu-section-title" id="pastry-title">Выпечка</h2>
+                    <ul class="menu-grid">
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/12.png" alt="Булочка с корицей">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">Булочка с корицей</h3>
+                                <p class="menu-card-text">Со сливочной глазурью</p>
+                                <p class="menu-card-price">3,20 €</p>
+                            </div>
+                        </li>
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/13.png" alt="Круассан">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">Круассан</h3>
+                                <p class="menu-card-text">На сливочном масле</p>
+                                <p class="menu-card-price">2,80 €</p>
+                            </div>
+                        </li>
+                        <li class="menu-card">
+                            <img class="menu-card-photo" src="img/14.png" alt="Яблочный пирог">
+                            <div class="menu-card-body">
+                                <h3 class="menu-card-title">Яблочный пирог</h3>
+                                <p class="menu-card-text">Кусок, 150 г</p>
+                                <p class="menu-card-price">4,20 €</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="menu-section" id="drinks" aria-labelledby="drinks-title">
+                    <h2 class="menu-section-title" id="drinks-title">Напитки</h2>
+                    <div class="drinks-table-wrap">
+                        <table class="drinks-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Напиток</th>
+                                    <th scope="col">Объём</th>
+                                    <th scope="col">Цена</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Эспрессо</td>
+                                    <td>30 мл</td>
+                                    <td>2,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Капучино</td>
+                                    <td>200 мл</td>
+                                    <td>3,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Чай с имбирём</td>
+                                    <td>300 мл</td>
+                                    <td>2,90 €</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <p>ул. Садовая, 12</p>
+                <p>Вт–Пт 7:30–19:00, Сб–Вс 8:00–17:00, Пн — выходной</p>
+                <p><a href="tel:+000000000000">+00 000 000 00 00</a></p>
+            </div>
+            <p class="footer-copy">© 2026 Пекарня «Корица». Учебный проект</p>
+        </div>
+    </footer>
+</body>
+
+</html>

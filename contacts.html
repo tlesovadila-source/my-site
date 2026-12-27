@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Пекарня «Корица»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Lora:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-w">
+            <a href="index.html" class="logo">Корица</a>
+            <nav aria-label="Основное меню">
+                <ul class="navlinks">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="contacts.html" class="active" aria-current="page">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-page" aria-labelledby="contacts-title">
+            <div class="container">
+                <h1 class="contacts-title" id="contacts-title">Контакты</h1>
+
+                <div class="contacts-grid">
+                    <ul class="contacts-list">
+                        <li class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </span>
+                            <div class="contact-info">
+                                <strong>Адрес:</strong>
+                                <span>ул. Садовая, 12</span>
+                            </div>
+                        </li>
+
+                        <li class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <div class="contact-info">
+                                <strong>Телефон:</strong>
+                                <a href="tel:+000000000000">+00 000 000 00 00</a>
+                            </div>
+                        </li>
+
+                        <li class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </span>
+                            <div class="contact-info">
+                                <strong>Почта:</strong>
+                                <a href="mailto:hello@korica.example">hello@korica.example</a>
+                            </div>
+                        </li>
+
+                        <li class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </span>
+                            <div class="contact-info">
+                                <strong>Часы работы:</strong>
+                                <span>Вторник–пятница 7:30–19:00<br>суббота и воскресенье 8:00–17:00<br>понедельник — выходной</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="contacts-photo">
+                        <img src="img/15.png" alt="Вход в пекарню Корица">
+                    </div>
+                </div>
+
+                <section class="order-section" id="order" aria-labelledby="order-title">
+                    <h2 class="order-title" id="order-title">Заказать к определённому дню</h2>
+
+                    <form class="order-form" action="thanks.html" method="get">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="order-name">Имя</label>
+                                <input id="order-name" name="name" type="text" placeholder="Ваше имя" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="order-phone">Телефон</label>
+                                <input id="order-phone" name="phone" type="tel" placeholder="+00 000 000 00 00" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="order-email">Почта</label>
+                                <input id="order-email" name="email" type="email" placeholder="hello@korica.example">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="order-item">Что заказываете</label>
+                                <select id="order-item" name="item" required>
+                                    <option value="" selected disabled>Выберите категорию</option>
+                                    <option value="bread">Хлеб</option>
+                                    <option value="pastry">Выпечка</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="order-date">Дата</label>
+                                <input id="order-date" name="date" type="date" required>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="order-comment">Комментарий</label>
+                                <textarea id="order-comment" name="comment" rows="3" placeholder="Пожелания к заказу"></textarea>
+                            </div>
+
+                            <div class="form-field form-field--full form-checkbox">
+                                <input id="order-agree" name="agree" type="checkbox" required>
+                                <label for="order-agree">Согласен на обработку данных</label>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="button order-submit">Отправить заказ</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <p>ул. Садовая, 12</p>
+                <p>Вт–Пт 7:30–19:00, Сб–Вс 8:00–17:00, Пн — выходной</p>
+                <p><a href="tel:+000000000000">+00 000 000 00 00</a></p>
+            </div>
+            <p class="footer-copy">© 2026 Пекарня «Корица». Учебный проект</p>
+        </div>
+    </footer>
+</body>
+
+</html>

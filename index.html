@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пекарня «Корица» — Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Lora:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-w">
+            <a href="index.html" class="logo">Корица</a>
+            <nav aria-label="Основное меню">
+                <ul class="navlinks">
+                    <li><a href="index.html" class="active" aria-current="page">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Свежий хлеб каждое утро</h1>
+                    <p>Печём на закваске с пяти утра. К открытию всё ещё тёплое.</p>
+                    <div class="hero-button">
+                        <a class="button" href="menu.html">Посмотреть меню</a>
+                    </div>
+                </div>
+                <div class="hero-photo">
+                    <img src="img/1.png" alt="Свежий хлеб и выпечка пекарни Корица">
+                </div>
+            </div>
+        </section>
+
+        <section class="popular" id="popular" aria-labelledby="popular-title">
+            <div class="container">
+                <h2 class="popular-title" id="popular-title">Что берут чаще всего</h2>
+
+                <ul class="popular-grid">
+                    <li class="card">
+                        <img class="card-photo" src="img/2.png" alt="Булочка с корицей">
+                        <div class="card-body">
+                            <h3 class="card-title">Булочка с корицей</h3>
+                            <p class="card-text">Мягкое тесто, корица и сливочная глазурь</p>
+                            <p class="card-price">3,20 €</p>
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <img class="card-photo" src="img/3.png" alt="Хлеб на закваске">
+                        <div class="card-body">
+                            <h3 class="card-title">Хлеб на закваске</h3>
+                            <p class="card-text">Хрустящая корка, 24 часа брожения</p>
+                            <p class="card-price">5,50 €</p>
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <img class="card-photo" src="img/4.png" alt="Круассан">
+                        <div class="card-body">
+                            <h3 class="card-title">Круассан</h3>
+                            <p class="card-text">Слоёное тесто на сливочном масле</p>
+                            <p class="card-price">2,80 €</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="about-bakery" id="bakery" aria-labelledby="about-title">
+            <div class="container bakery-grid">
+                <div class="about-photo">
+                    <img src="img/5.png" alt="Повара пекарни Корица за работой">
+                </div>
+                <div class="about-content">
+                    <h2 id="about-title">Маленькая пекарня на Садовой</h2>
+                    <p>Мы открылись в 2018 году втроём. Сегодня нас восемь, но тесто по-прежнему месим небольшими партиями. Муку берём у одной мельницы, а рецепт закваски не меняли ни разу.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="guests" id="guests-say" aria-labelledby="guests-title">
+            <div class="container">
+                <h2 class="guests-title" id="guests-title">Что говорят гости</h2>
+
+                <ul class="say-grid">
+                    <li class="reviews">
+                        <img class="say-photo" src="img/6.png" alt="Портрет Марины">
+                        <div class="say-body">
+                            <p class="say-quote">Захожу каждую субботу за хлебом. До дома довожу не всегда целым.</p>
+                            <p class="say-author">Марина</p>
+                            <div class="say-rating" role="img" aria-label="Оценка 5 из 5">
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="reviews">
+                        <img class="say-photo" src="img/7.png" alt="Портрет Артёма">
+                        <div class="say-body">
+                            <p class="say-quote">Лучшие булочки с корицей в районе. Приходите до десяти, потом разбирают.</p>
+                            <p class="say-author">Артём</p>
+                            <div class="say-rating" role="img" aria-label="Оценка 5 из 5">
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                                <span aria-hidden="true">★</span>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="breakfast" id="breakfast" aria-labelledby="breakfast-title">
+            <div class="container">
+                <div class="breakfast-banner">
+                    <img class="breakfast-bg" src="img/8.png" alt="Чашка кофе и круассан">
+                    <div class="breakfast-inner">
+                        <div class="breakfast-content">
+                            <h2 class="breakfast-title" id="breakfast-title">Заходите на завтрак</h2>
+                            <p class="breakfast-text">Открыты каждый день, кроме понедельника</p>
+                            <a class="button" href="contacts.html">Как нас найти</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <p>ул. Садовая, 12</p>
+                <p>Вт–Пт 7:30–19:00, Сб–Вс 8:00–17:00, Пн — выходной</p>
+                <p><a href="tel:+000000000000">+00 000 000 00 00</a></p>
+            </div>
+            <p class="footer-copy">© 2026 Пекарня «Корица». Учебный проект</p>
+        </div>
+    </footer>
+</body>
+
+</html>
